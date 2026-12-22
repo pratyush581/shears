@@ -1,19 +1,23 @@
 [package]
-name = "TOOL"
+name = "shears"
 version = "0.1.0"
 edition = "2024"
-description = "TOOL — one-line pitch"
+description = "Fast git worktree manager for the agent era — list, add, switch, prune, remove worktrees as one binary"
 license = "MIT OR Apache-2.0"
-repository = "https://github.com/USER/TOOL"
+repository = "https://github.com/pratyush581/shears"
 readme = "README.md"
-keywords = ["cli"]
-categories = ["command-line-utilities"]
+keywords = ["git", "worktree", "cli", "productivity"]
+categories = ["command-line-utilities", "development-tools"]
 
 [dependencies]
 clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rayon = "1"
 
 [dev-dependencies]
 criterion = { version = "0.5", features = ["html_reports"] }
+tempfile = "3"
 
 [[bench]]
 name = "bench"
